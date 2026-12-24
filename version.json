@@ -1,11 +1,11 @@
 {
-  "commit": "6eaabbb5",
-  "builtAt": "2026-12-24T09:34:30.141Z",
+  "commit": "311ee05d",
+  "builtAt": "2026-12-24T21:00:16.950625Z",
   "htmlPages": 19788,
   "latestStoreVersion": "0.1.4",
   "minRequiredVersion": "0.1.2",
-  "iosBuildNumber": 35,
-  "androidVersionCode": 35,
+  "iosBuildNumber": 36,
+  "androidVersionCode": 36,
   "iosAppId": "6827848273",
   "iosStoreUrl": "https://apps.apple.com/app/id6827848273",
   "androidStoreUrl": "https://play.google.com/store/apps/details?id=ai.kolcu.wowforeverpath"
