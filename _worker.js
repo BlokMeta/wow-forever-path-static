@@ -6,7 +6,7 @@
  * to a page that names the address without it as its own. Here both forms open the page. There is no redirect back to the short
  * form: browsers keep the old 308 and would go round in circles.
  */
-const PACKS={"de/quests":45,"de/talent":30,"de/lore":11,"es/quests":45,"es/talent":30,"es/lore":11,"es-MX/quests":45,"es-MX/talent":30,"es-MX/lore":11,"fr/quests":45,"fr/talent":30,"fr/lore":11,"it/quests":45,"it/talent":30,"it/lore":11,"ko/quests":45,"ko/talent":30,"ko/lore":11,"pt-BR/quests":45,"pt-BR/talent":30,"pt-BR/lore":11,"ru/quests":45,"ru/talent":30,"ru/lore":11,"tr/quests":45,"tr/talent":30,"tr/lore":11,"zh-CN/quests":45,"zh-CN/talent":30,"zh-CN/lore":11,"zh-TW/quests":45,"zh-TW/talent":30,"zh-TW/lore":11};
+const PACKS={"de/quests":46,"de/talent":30,"de/lore":11,"es/quests":46,"es/talent":30,"es/lore":11,"es-MX/quests":46,"es-MX/talent":30,"es-MX/lore":11,"fr/quests":46,"fr/talent":30,"fr/lore":11,"it/quests":46,"it/talent":30,"it/lore":11,"ko/quests":46,"ko/talent":30,"ko/lore":11,"pt-BR/quests":46,"pt-BR/talent":30,"pt-BR/lore":11,"ru/quests":46,"ru/talent":30,"ru/lore":11,"tr/quests":46,"tr/talent":30,"tr/lore":11,"zh-CN/quests":46,"zh-CN/talent":30,"zh-CN/lore":11,"zh-TW/quests":46,"zh-TW/talent":30,"zh-TW/lore":11};
 const HEADERS={
  'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=0, must-revalidate',
  'referrer-policy':'strict-origin-when-cross-origin','x-frame-options':'DENY','x-content-type-options':'nosniff',
