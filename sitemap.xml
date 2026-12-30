@@ -617,6 +617,8 @@
 <url><loc>https://wowforeverpath.com/de/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -627,6 +629,7 @@
 <url><loc>https://wowforeverpath.com/de/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -694,6 +697,7 @@
 <url><loc>https://wowforeverpath.com/de/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Master%20Feardred%20(quest)</loc></url>
@@ -722,6 +726,7 @@
 <url><loc>https://wowforeverpath.com/de/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Odd%20Totems</loc></url>
@@ -743,9 +748,12 @@
 <url><loc>https://wowforeverpath.com/de/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Poison%20Tips</loc></url>
@@ -792,6 +800,7 @@
 <url><loc>https://wowforeverpath.com/de/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -808,6 +817,7 @@
 <url><loc>https://wowforeverpath.com/de/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -859,6 +869,7 @@
 <url><loc>https://wowforeverpath.com/de/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -986,6 +997,7 @@
 <url><loc>https://wowforeverpath.com/de/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/WANTED:%20Bruuz</loc></url>
@@ -999,12 +1011,14 @@
 <url><loc>https://wowforeverpath.com/de/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Yashiro's%20Windwalk</loc></url>
@@ -1012,6 +1026,7 @@
 <url><loc>https://wowforeverpath.com/de/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/de/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/de/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/de/races</loc></url>
 <url><loc>https://wowforeverpath.com/de/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/de/races/gnome</loc></url>
@@ -2128,6 +2143,8 @@
 <url><loc>https://wowforeverpath.com/en/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -2138,6 +2155,7 @@
 <url><loc>https://wowforeverpath.com/en/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -2205,6 +2223,7 @@
 <url><loc>https://wowforeverpath.com/en/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Master%20Feardred%20(quest)</loc></url>
@@ -2233,6 +2252,7 @@
 <url><loc>https://wowforeverpath.com/en/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Odd%20Totems</loc></url>
@@ -2254,9 +2274,12 @@
 <url><loc>https://wowforeverpath.com/en/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Poison%20Tips</loc></url>
@@ -2303,6 +2326,7 @@
 <url><loc>https://wowforeverpath.com/en/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -2319,6 +2343,7 @@
 <url><loc>https://wowforeverpath.com/en/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -2370,6 +2395,7 @@
 <url><loc>https://wowforeverpath.com/en/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -2497,6 +2523,7 @@
 <url><loc>https://wowforeverpath.com/en/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/WANTED:%20Bruuz</loc></url>
@@ -2510,12 +2537,14 @@
 <url><loc>https://wowforeverpath.com/en/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Yashiro's%20Windwalk</loc></url>
@@ -2523,6 +2552,7 @@
 <url><loc>https://wowforeverpath.com/en/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/en/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/en/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/en/races</loc></url>
 <url><loc>https://wowforeverpath.com/en/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/en/races/gnome</loc></url>
@@ -3640,6 +3670,8 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -3650,6 +3682,7 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -3717,6 +3750,7 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Master%20Feardred%20(quest)</loc></url>
@@ -3745,6 +3779,7 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Odd%20Totems</loc></url>
@@ -3766,9 +3801,12 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Poison%20Tips</loc></url>
@@ -3815,6 +3853,7 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -3831,6 +3870,7 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -3882,6 +3922,7 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -4009,6 +4050,7 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/WANTED:%20Bruuz</loc></url>
@@ -4022,12 +4064,14 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Yashiro's%20Windwalk</loc></url>
@@ -4035,6 +4079,7 @@
 <url><loc>https://wowforeverpath.com/es-MX/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/es-MX/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/races</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/es-MX/races/gnome</loc></url>
@@ -5150,6 +5195,8 @@
 <url><loc>https://wowforeverpath.com/es/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -5160,6 +5207,7 @@
 <url><loc>https://wowforeverpath.com/es/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -5227,6 +5275,7 @@
 <url><loc>https://wowforeverpath.com/es/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Master%20Feardred%20(quest)</loc></url>
@@ -5255,6 +5304,7 @@
 <url><loc>https://wowforeverpath.com/es/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Odd%20Totems</loc></url>
@@ -5276,9 +5326,12 @@
 <url><loc>https://wowforeverpath.com/es/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Poison%20Tips</loc></url>
@@ -5325,6 +5378,7 @@
 <url><loc>https://wowforeverpath.com/es/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -5341,6 +5395,7 @@
 <url><loc>https://wowforeverpath.com/es/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -5392,6 +5447,7 @@
 <url><loc>https://wowforeverpath.com/es/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -5519,6 +5575,7 @@
 <url><loc>https://wowforeverpath.com/es/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/WANTED:%20Bruuz</loc></url>
@@ -5532,12 +5589,14 @@
 <url><loc>https://wowforeverpath.com/es/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Yashiro's%20Windwalk</loc></url>
@@ -5545,6 +5604,7 @@
 <url><loc>https://wowforeverpath.com/es/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/es/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/es/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/es/races</loc></url>
 <url><loc>https://wowforeverpath.com/es/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/es/races/gnome</loc></url>
@@ -6661,6 +6721,8 @@
 <url><loc>https://wowforeverpath.com/fr/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -6671,6 +6733,7 @@
 <url><loc>https://wowforeverpath.com/fr/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -6738,6 +6801,7 @@
 <url><loc>https://wowforeverpath.com/fr/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Master%20Feardred%20(quest)</loc></url>
@@ -6766,6 +6830,7 @@
 <url><loc>https://wowforeverpath.com/fr/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Odd%20Totems</loc></url>
@@ -6787,9 +6852,12 @@
 <url><loc>https://wowforeverpath.com/fr/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Poison%20Tips</loc></url>
@@ -6836,6 +6904,7 @@
 <url><loc>https://wowforeverpath.com/fr/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -6852,6 +6921,7 @@
 <url><loc>https://wowforeverpath.com/fr/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -6903,6 +6973,7 @@
 <url><loc>https://wowforeverpath.com/fr/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -7030,6 +7101,7 @@
 <url><loc>https://wowforeverpath.com/fr/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/WANTED:%20Bruuz</loc></url>
@@ -7043,12 +7115,14 @@
 <url><loc>https://wowforeverpath.com/fr/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Yashiro's%20Windwalk</loc></url>
@@ -7056,6 +7130,7 @@
 <url><loc>https://wowforeverpath.com/fr/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/fr/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/fr/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/fr/races</loc></url>
 <url><loc>https://wowforeverpath.com/fr/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/fr/races/gnome</loc></url>
@@ -8172,6 +8247,8 @@
 <url><loc>https://wowforeverpath.com/it/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -8182,6 +8259,7 @@
 <url><loc>https://wowforeverpath.com/it/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -8249,6 +8327,7 @@
 <url><loc>https://wowforeverpath.com/it/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Master%20Feardred%20(quest)</loc></url>
@@ -8277,6 +8356,7 @@
 <url><loc>https://wowforeverpath.com/it/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Odd%20Totems</loc></url>
@@ -8298,9 +8378,12 @@
 <url><loc>https://wowforeverpath.com/it/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Poison%20Tips</loc></url>
@@ -8347,6 +8430,7 @@
 <url><loc>https://wowforeverpath.com/it/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -8363,6 +8447,7 @@
 <url><loc>https://wowforeverpath.com/it/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -8414,6 +8499,7 @@
 <url><loc>https://wowforeverpath.com/it/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -8541,6 +8627,7 @@
 <url><loc>https://wowforeverpath.com/it/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/WANTED:%20Bruuz</loc></url>
@@ -8554,12 +8641,14 @@
 <url><loc>https://wowforeverpath.com/it/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Yashiro's%20Windwalk</loc></url>
@@ -8567,6 +8656,7 @@
 <url><loc>https://wowforeverpath.com/it/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/it/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/it/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/it/races</loc></url>
 <url><loc>https://wowforeverpath.com/it/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/it/races/gnome</loc></url>
@@ -9683,6 +9773,8 @@
 <url><loc>https://wowforeverpath.com/ko/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -9693,6 +9785,7 @@
 <url><loc>https://wowforeverpath.com/ko/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -9760,6 +9853,7 @@
 <url><loc>https://wowforeverpath.com/ko/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Master%20Feardred%20(quest)</loc></url>
@@ -9788,6 +9882,7 @@
 <url><loc>https://wowforeverpath.com/ko/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Odd%20Totems</loc></url>
@@ -9809,9 +9904,12 @@
 <url><loc>https://wowforeverpath.com/ko/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Poison%20Tips</loc></url>
@@ -9858,6 +9956,7 @@
 <url><loc>https://wowforeverpath.com/ko/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -9874,6 +9973,7 @@
 <url><loc>https://wowforeverpath.com/ko/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -9925,6 +10025,7 @@
 <url><loc>https://wowforeverpath.com/ko/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -10052,6 +10153,7 @@
 <url><loc>https://wowforeverpath.com/ko/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/WANTED:%20Bruuz</loc></url>
@@ -10065,12 +10167,14 @@
 <url><loc>https://wowforeverpath.com/ko/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Yashiro's%20Windwalk</loc></url>
@@ -10078,6 +10182,7 @@
 <url><loc>https://wowforeverpath.com/ko/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/ko/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/ko/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ko/races</loc></url>
 <url><loc>https://wowforeverpath.com/ko/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/ko/races/gnome</loc></url>
@@ -11194,6 +11299,8 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -11204,6 +11311,7 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -11271,6 +11379,7 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Master%20Feardred%20(quest)</loc></url>
@@ -11299,6 +11408,7 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Odd%20Totems</loc></url>
@@ -11320,9 +11430,12 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Poison%20Tips</loc></url>
@@ -11369,6 +11482,7 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -11385,6 +11499,7 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -11436,6 +11551,7 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -11563,6 +11679,7 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/WANTED:%20Bruuz</loc></url>
@@ -11576,12 +11693,14 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Yashiro's%20Windwalk</loc></url>
@@ -11589,6 +11708,7 @@
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/pt-BR/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/races</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/pt-BR/races/gnome</loc></url>
@@ -12705,6 +12825,8 @@
 <url><loc>https://wowforeverpath.com/ru/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -12715,6 +12837,7 @@
 <url><loc>https://wowforeverpath.com/ru/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -12782,6 +12905,7 @@
 <url><loc>https://wowforeverpath.com/ru/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Master%20Feardred%20(quest)</loc></url>
@@ -12810,6 +12934,7 @@
 <url><loc>https://wowforeverpath.com/ru/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Odd%20Totems</loc></url>
@@ -12831,9 +12956,12 @@
 <url><loc>https://wowforeverpath.com/ru/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Poison%20Tips</loc></url>
@@ -12880,6 +13008,7 @@
 <url><loc>https://wowforeverpath.com/ru/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -12896,6 +13025,7 @@
 <url><loc>https://wowforeverpath.com/ru/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -12947,6 +13077,7 @@
 <url><loc>https://wowforeverpath.com/ru/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -13074,6 +13205,7 @@
 <url><loc>https://wowforeverpath.com/ru/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/WANTED:%20Bruuz</loc></url>
@@ -13087,12 +13219,14 @@
 <url><loc>https://wowforeverpath.com/ru/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Yashiro's%20Windwalk</loc></url>
@@ -13100,6 +13234,7 @@
 <url><loc>https://wowforeverpath.com/ru/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/ru/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/ru/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/ru/races</loc></url>
 <url><loc>https://wowforeverpath.com/ru/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/ru/races/gnome</loc></url>
@@ -14216,6 +14351,8 @@
 <url><loc>https://wowforeverpath.com/tr/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -14226,6 +14363,7 @@
 <url><loc>https://wowforeverpath.com/tr/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -14293,6 +14431,7 @@
 <url><loc>https://wowforeverpath.com/tr/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Master%20Feardred%20(quest)</loc></url>
@@ -14321,6 +14460,7 @@
 <url><loc>https://wowforeverpath.com/tr/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Odd%20Totems</loc></url>
@@ -14342,9 +14482,12 @@
 <url><loc>https://wowforeverpath.com/tr/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Poison%20Tips</loc></url>
@@ -14391,6 +14534,7 @@
 <url><loc>https://wowforeverpath.com/tr/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -14407,6 +14551,7 @@
 <url><loc>https://wowforeverpath.com/tr/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -14458,6 +14603,7 @@
 <url><loc>https://wowforeverpath.com/tr/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -14585,6 +14731,7 @@
 <url><loc>https://wowforeverpath.com/tr/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/WANTED:%20Bruuz</loc></url>
@@ -14598,12 +14745,14 @@
 <url><loc>https://wowforeverpath.com/tr/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Yashiro's%20Windwalk</loc></url>
@@ -14611,6 +14760,7 @@
 <url><loc>https://wowforeverpath.com/tr/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/tr/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/tr/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/tr/races</loc></url>
 <url><loc>https://wowforeverpath.com/tr/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/tr/races/gnome</loc></url>
@@ -15727,6 +15877,8 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -15737,6 +15889,7 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -15804,6 +15957,7 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Master%20Feardred%20(quest)</loc></url>
@@ -15832,6 +15986,7 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Odd%20Totems</loc></url>
@@ -15853,9 +16008,12 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Poison%20Tips</loc></url>
@@ -15902,6 +16060,7 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -15918,6 +16077,7 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -15969,6 +16129,7 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -16096,6 +16257,7 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/WANTED:%20Bruuz</loc></url>
@@ -16109,12 +16271,14 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Yashiro's%20Windwalk</loc></url>
@@ -16122,6 +16286,7 @@
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/zh-CN/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/races</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/zh-CN/races/gnome</loc></url>
@@ -17238,6 +17403,8 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/For%20Further%20Study</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/For%20Honor%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Forgotten%20Loa%20Idols</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Forlorn%20Gardens%20(quest)</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Forlorn%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Foul%20Matriarch</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Fox%20Hole</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Fragments%20of%20the%20Pylons</loc></url>
@@ -17248,6 +17415,7 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Get%20the%20Goods</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Get%20to%20the%20Roots%20of%20It%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Get%20to%20the%20Roots%20of%20It%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Gleaming%20Crescent%20Necklace%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Gleaning%20Our%20Future</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Glyphic%20Parchment%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Gnoll%20Infestation%20(Alliance)</loc></url>
@@ -17315,6 +17483,7 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Magics%20of%20the%20Drowned%20City</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Making%20Contact%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Making%20Repairs%20(Forever)</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Mana%20Mania</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Manna-Enriched%20Horse%20Feed%20(Horde)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Mapping%20the%20Way%20Forward</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Master%20Feardred%20(quest)</loc></url>
@@ -17343,6 +17512,7 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/No%20Orc%20Left%20Behind%20(Alcaz%20Prison)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/No%20Soldier%20Left%20Behind%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Not%20Dead%20Yet</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Not%20on%20Squealing%20Terms</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Notation,%20Notation,%20Notation</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Notes%20on%20Draenethyst</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Odd%20Totems</loc></url>
@@ -17364,9 +17534,12 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Outing%20Outcasts</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Panic%20at%20the%20Digsite</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Parts%20and%20Pieces</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Passing%20the%20Blame</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Patience%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Pay%20to%20Play%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Paying%20Back%20the%20Pact</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Phantasmal%20Problems</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Phantasmal%20Problems%20(2)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Philmor's%20Favor</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Pigments%20for%20Paints</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Poison%20Tips</loc></url>
@@ -17413,6 +17586,7 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Rocket%20Gnomes</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Rocks%20to%20Rests</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Rootwork</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Rot%20and%20Regret</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Rotgath%20Stonebeard%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Rough%20Wolf%20Pelts</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Rub%20Some%20Dirt%20In%20It</loc></url>
@@ -17429,6 +17603,7 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Seeking%20Caitlin</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Seeking%20Refuge</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Shady%20Saltseers</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Shared%20Fury</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Shaw%20Needs%20To%20Know</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Shhh!%20We're%20Hunting%20Kobolds</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Shipping%20Label%20(Alliance)</loc></url>
@@ -17480,6 +17655,7 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Taking%20to%20New%20Heights</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Taste%20of%20Ash</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Tazzik's%20Dues</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Tempered%20Expectations</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Test%20Your%20Theory</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Testing%20the%20Wells</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/That%20Shadowvale%20Green%20Elixir</loc></url>
@@ -17607,6 +17783,7 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Valley%20of%20Bones%20(Gelkis)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Valley%20of%20Bones%20(Magram)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Ve'han's%20Fall</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Vengeful%20Trail</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Visions%20of%20Another%20(Forever)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Vrang's%20Game</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/WANTED:%20Bruuz</loc></url>
@@ -17620,12 +17797,14 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Welcome!%20(Thendal%20Grove)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/What%20Comes%20Next%20(Alliance)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/What%20Comes%20Next%20(Horde)</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/What%20They've%20Done%20to%20My%20Peonies</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/What%20We%20Lost</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Whispering%20Horror%20Residue%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Whuut's%20the%20Rush</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Wild%20Eyes</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Windswept%20Wards</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Woods%20Workshop</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Word%20of%20the%20Woods</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Work%20Well%20Done</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Wrongly%20Blamed,%20Justly%20Corrected</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Yashiro's%20Windwalk</loc></url>
@@ -17633,6 +17812,7 @@
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Your%20Final%20Reward</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Your%20Package%20Has%20Arrived</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/quests/Zimmix's%20Great%20Escape</loc></url>
+<url><loc>https://wowforeverpath.com/zh-TW/quests/Zum'rah's%20Head%20(quest)</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/races</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/races/dwarf</loc></url>
 <url><loc>https://wowforeverpath.com/zh-TW/races/gnome</loc></url>
